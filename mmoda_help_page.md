@@ -64,3 +64,7 @@ The output includes:
 
 - **Table of integrated fluxes** – A table listing the total fluxmeasured in each photometric band over the queried region.
 - **Figure** – A plot showing the flux as a function of the average energy (or wavelength) of each filter band, providing a basic spectral energy distribution (SED) overview.
+
+## Acknowledgement
+
+This project uses a simplified version of the [astroquery DESI module](https://github.com/oda-hub/astroquery/tree/master/astroquery/desi), implemented in [`desi.py`](desi.py).
